@@ -2,7 +2,7 @@
 
 **Course:** 09131306 Mobile Application Program Development  
 **Student ID:** `<116710905081-1>`  
-**Repository:** `<YOUR_PUBLIC_GITHUB_URL>`
+**Repository:** `<https://github.com/Chanathip-tech/Flutter-Visual-Debugging-.git>`
 
 ---
 
