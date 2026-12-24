@@ -1,7 +1,7 @@
 # Flutter Visual Debugging Report (Chapter 3)
 
 **Course:** 09131306 Mobile Application Program Development  
-**Student ID:** `<YOUR_STUDENT_ID>`  
+**Student ID:** `<116710905081-1>`  
 **Repository:** `<YOUR_PUBLIC_GITHUB_URL>`
 
 ---
@@ -106,5 +106,4 @@
 ## AI Usage Disclosure
 
 - **AI Tool Used:** Gemini
-- **Purpose:** ใช้ช่วยตรวจสอบข้อผิดพลาดด้าน UI/Layout ในโค้ดทั้ง 4 หน้าตามเกณฑ์ของบทเรียน, แนะนำการใช้ Widget และ Property ที่เหมาะสม (เช่น `Expanded`, `BoxDecoration`, `TextOverflow.ellipsis`, `Padding`, `SizedBox`) และช่วยร่างโครงสร้างรายงานสรุป Before/After โดยผู้จัดทำได้นำไปทดสอบรันจริงบน Chrome, แคปภาพหน้าจอตรวจสอบผลลัพธ์ และทำความเข้าใจการแก้ไขในแต่ละจุดด้วยตนเอง
-```[cite: 1, 2, 3, 4, 5, 6]
+- **Purpose:** ใช้ช่วยตรวจสอบข้อผิดพลาดด้าน UI/Layout ในโค้ดทั้ง 4 หน้าตามเกณฑ์ของบทเรียน, แนะนำการใช้ Widget และ Property ที่เหมาะสม
